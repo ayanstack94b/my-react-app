@@ -6,9 +6,9 @@ const Navbar = () => {
     const links = <>
         <li><Link href={'/'}>Home</Link></li>
         <li><Link href={'/about'}>About</Link></li>
-        <li><Link href={'/contact '}>Contact</Link></li>
-        <li><Link href={'/about/developers/'}>Developers</Link></li>
         <li><Link href={'/blogs'}>Blogs</Link></li>
+        <li><Link href={'/dashboard'}>Dashboard</Link></li>
+        <li><Link href={'/users'}>Users</Link></li>
     </>
 
     return (
