@@ -1,14 +1,19 @@
+'use client'
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import React from 'react';
 
 const Navbar = () => {
 
+    const pathName = usePathname()
+    console.log('Path name', pathName);
+
     const links = <>
-        <li><Link href={'/'}>Home</Link></li>
-        <li><Link href={'/about'}>About</Link></li>
-        <li><Link href={'/blogs'}>Blogs</Link></li>
-        <li><Link href={'/dashboard'}>Dashboard</Link></li>
-        <li><Link href={'/users'}>Users</Link></li>
+        <li><Link className={pathName === '/' ? 'text-blue-500 font-bold text-lg' : ''} href={'/'}>Home</Link></li>
+        <li><Link className={pathName === '/about' ? 'text-blue-500 font-bold text-lg' : ''} href={'/about'}>About</Link></li>
+        <li><Link className={pathName === '/blogs' ? 'text-blue-500 font-bold text-lg' : ''} href={'/blogs'}>Blogs</Link></li>
+        <li><Link className={pathName === '/dashboard' ? 'text-blue-500 font-bold text-lg' : ''} href={'/dashboard'}>Dashboard</Link></li>
+        <li><Link className={pathName === '/users' ? 'text-blue-500 font-bold text-lg' : ''} href={'/users'}>Users</Link></li>
     </>
 
     return (
